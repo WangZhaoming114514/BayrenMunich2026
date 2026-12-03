@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Noto Serif SC", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-cinema-bg: #13100F;
+  --color-cinema-surface: #1C1715;
+  --color-cinema-elevated: #241E1B;
+  --color-cinema-ink: #EFE6D8;
+  --color-cinema-muted: #A69989;
+  --color-bayern-red: #DC052D;
+  --color-trophy-gold: #D4A84B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #13100F;
+    color: #EFE6D8;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-editorial {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.film-grain-overlay {
+  background-image: radial-gradient(rgba(255, 232, 196, 0.045) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+.crt-scanlines {
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0px,
+    rgba(0, 0, 0, 0) 2px,
+    rgba(19, 16, 15, 0.16) 3px,
+    rgba(19, 16, 15, 0.16) 4px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

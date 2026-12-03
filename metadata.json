@@ -1,0 +1,6 @@
+{
+  "name": "塞贝纳记忆馆 · 拜仁慕尼黑像素编年史 1965–2026",
+  "description": "16-bit 暖色调怀旧电影像素风拜仁慕尼黑编年史（1965/66–2025/26）、18位名宿多镜头传记与14枚退役球星感人彩蛋放映馆。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
